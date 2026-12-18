@@ -71,7 +71,7 @@
 - 线性代数使用 Gilbert Strang 的 *Linear Algebra and Its Applications*，第 4 版。
 - 复变函数使用 Dennis G. Zill 与 Michael R. Cullen 的 *Advanced Engineering Mathematics*，第 7 版。大纲也接受早期版本。
 
-## 🤝 贡献者信息 (Contributors)
+## 🤝 贡献者信息 (Contributor)
 
 
 | 姓名 | 联系方式（选填） | 所属学院 | 学系 / 专业 | 入学年份 | 学位层次 | 期中成绩 | 期中排名 | 期末成绩 | 期末排名 | Quiz 成绩 |
