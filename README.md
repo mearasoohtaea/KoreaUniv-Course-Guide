@@ -24,7 +24,7 @@
 
 ---
 
-## 🤝 如何贡献 (Contribution)
+## 🤝 如何贡献 (Other Contribution)
 
 欢迎通过 Pull Request 提交你的资料！
 - 笔记建议使用 Markdown 或 PDF 格式。
