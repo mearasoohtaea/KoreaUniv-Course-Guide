@@ -13,6 +13,29 @@
 
 这门课把线性代数、向量微积分和复变函数用于电气电子工程，内容涉及常微分方程、传递函数和线性系统的稳定性。教学大纲建议电气电子工学部二年级学生修读，先修基础为微积分。
 
+### 每周授课安排 (Weekly Schedule)
+
+| 周次 | 授课主题 | 英文主题 |
+| ---: | --- | --- |
+| 1 | 向量、矩阵及其运算 | Vectors, matrices, and their operations |
+| 2 | 向量空间、基与线性无关 | Vector spaces, basis, and linear independence |
+| 3 | 变换 | Transformations |
+| 4 | 特征值与特征向量 | Eigenvalues and eigenvectors |
+| 5 | 矩阵运算 | Matrix manipulation |
+| 6 | 矩阵运算与分解 | Matrix manipulation and decompositions |
+| 7 | AI 与数据处理中用到的矩阵和向量运算 | Matrix and vector operations in AI and data processing |
+| 8 | **期中考试** | Midterm |
+| 9 | 向量场与向量微积分 | Vector fields and calculus |
+| 10 | 向量场与向量微积分 | Vector fields and calculus |
+| 11 | 格林定理与斯托克斯定理 | Green's theorem and Stokes' theorem |
+| 12 | 复数与复函数 | Complex numbers and functions |
+| 13 | 复函数与运算 | Complex functions and operations |
+| 14 | 复微积分 | Complex calculus |
+| 15 | 复微积分 | Complex calculus |
+| 16 | **期末考试** | Final |
+
+以上按教学大纲的每周进度表整理。进度表把期中列在第 8 周，大纲备注另写第 9 周。具体考试时间以当期课程通知为准。
+
 ## 💬 个人评价 (Personal Review)
 
 - **对教授的评价** · 课堂讲解、授课节奏与答疑体验（待补充）
