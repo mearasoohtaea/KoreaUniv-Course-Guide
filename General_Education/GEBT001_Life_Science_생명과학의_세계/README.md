@@ -19,5 +19,14 @@
 ## 📂 资源目录
 - [生命科学历年真题开源智能学习系统](https://my-bio-quiz-niubidezhongguoren.streamlit.app/)
 - [生命科学族谱大汇总 (Google Drive 文件夹) ](https://drive.google.com/drive/folders/1MH5UKp5TFATSo-Yi9J7XO2kU_kRSH2qV?usp=sharing)
+
+## 🤝 贡献者信息 (Contributors)
+
+每位贡献者填一行。联系方式可填愿意公开的邮箱或 GitHub 主页。学位层次可填本科、硕士或博士。贡献内容可附上资料对应的学期、班次或贡献日期。
+
+| 姓名 | 联系方式（选填） | 所属学院 | 学系 / 专业 | 入学年份 | 学位层次 | 贡献内容 |
+| --- | --- | --- | --- | --- | --- | --- |
+| 待填写 |  |  |  |  |  |  |
+
 ---
 [👈 返回主目录](https://github.com/mearasoohtaea/KoreaUniv-Course-Guide)
