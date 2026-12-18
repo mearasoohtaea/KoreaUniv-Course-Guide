@@ -16,9 +16,11 @@
 
 ## 📂 目录结构 (Organization)
 
-* [x] **General Education / 教养课 (교양)**
-* [x] **Major Required / 专业必修 (전공필수)** it is coming...
-* [x] **Major Elective / 专业选修 (전공선택)**
+| 课程类别 | 收录课程 |
+| --- | --- |
+| [General Education / 教养课 (교양)](./General_Education/README.md) | 生命科学的世界、普通物理学 I |
+| [Major Required / 专业必修 (전공필수)](./Major_Required/README.md) | [KECE232-04 工程数学Ⅱ](./Major_Required/KECE232_Engineering_Mathematics_II/README.md) |
+| Major Elective / 专业选修 (전공선택) | 待收录 |
 
 ---
 
