@@ -33,7 +33,7 @@
 
 ---
 
-## 👥 贡献者 (Contributors)
+## 👥 其他贡献者 (Contributors)
 
 - [Michaelgu0322](https://github.com/Michaelgu0322)
 
