@@ -33,6 +33,12 @@
 
 ---
 
+## 👥 贡献者 (Contributors)
+
+- [Michaelgu0322](https://github.com/Michaelgu0322)
+
+---
+
 ## 📜 许可证 (License)
 
 本项目文档部分遵循 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) 协议，代码部分遵循 MIT 协议。**禁止任何形式的商业行为（如打包售卖资料）。**
