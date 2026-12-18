@@ -17,7 +17,8 @@
 ## 📂 目录结构 (Organization)
 
 * [x] **General Education / 教养课 (교양)**
-* [ ] **Major Required / 专业必修 (전공필수)** it is coming...
+* [x] **Major Required / 专业必修 (전공필수)**
+  * [KECE232-04 工程数学Ⅱ / 공학수학Ⅱ (영강)](./Major_Required/KECE232_Engineering_Mathematics_II/README.md)
 * [x] **Major Elective / 专业选修 (전공선택)**
 
 ---
